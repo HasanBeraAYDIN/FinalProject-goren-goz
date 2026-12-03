@@ -69,5 +69,7 @@ assets/models/        # Cihaz-içi nesne tanıma modeli (TFLite)
 
 ## Notlar
 
-- Uygulama yalnızca Android için test edilmiştir.
-- API anahtarları `.env` içinde tutulur ve repoya eklenmez.
+## Ekip ve katkım
+Bu proje Sakarya Üniversitesi bitirme projesi olarak Ömer Keleş ve Can Örge ile birlikte geliştirildi.
+Benim sorumluluğum: yerelde kullanılacak yapay zeka modeli ile ilgi kısımlardı.
+
