@@ -2,6 +2,11 @@
 
 Görme engelli bireyler için yapay zekâ destekli sesli asistan ve navigasyon uygulaması. (Bitirme Projesi)
 
+## Ekip ve katkım
+Bu proje Sakarya Üniversitesi bitirme projesi olarak Ömer Keleş ve Can Örge ile birlikte geliştirildi.
+Benim sorumluluğum: Benim sorumluluğum: cihaz-içi (offline) nesne tanıma — TFLite modelinin
+eğitilmesi/dönüştürülmesi ve uygulamaya entegrasyonu (`local_detection_service.dart`).
+
 Tüm ekran tek bir dokunmatik alandır; uygulama ses, titreşim ve jestlerle kullanılır. Arka plandaki görsel arayüz, harita ve sistem paneli jüri/geliştirici içindir.
 
 ## Özellikler
@@ -69,7 +74,4 @@ assets/models/        # Cihaz-içi nesne tanıma modeli (TFLite)
 
 ## Notlar
 
-## Ekip ve katkım
-Bu proje Sakarya Üniversitesi bitirme projesi olarak Ömer Keleş ve Can Örge ile birlikte geliştirildi.
-Benim sorumluluğum: yerelde kullanılacak yapay zeka modeli ile ilgi kısımlardı.
 
